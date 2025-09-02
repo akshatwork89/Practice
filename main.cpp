@@ -35,6 +35,16 @@ int main()
                 result = num1 + num2;
                 cout << "Result: " << result << endl;
                 break;
+
+            case 2: 
+                cout << "Enter num1 numbers: ";
+                cin >> num1; 
+                cout << "Enter num2 numbers: ";
+                cin >> num2;
+                result = num1 - num2;
+                cout << "Result: " << result << endl;
+                break;
+
            
             case 5: 
                 cout << "Exiting calculator.\n";
